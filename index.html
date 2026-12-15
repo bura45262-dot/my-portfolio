@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biruk Endegena | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">Biruk<span class="accent-dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-content">
+      <div class="hero-status">
+        <span class="status-dot"></span> Available for opportunities
+      </div>
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Biruk Endegena</h1>
+      <div class="hero-typewriter"><span id="typewriter"></span></div>
+      <p class="hero-desc">
+        Computer Engineering student at Bahir Dar Institute of Technology, passionate about
+        building real-world software systems, responsive web applications, and creative video content.
+      </p>
+      <div class="hero-tags">
+        <span><i class="fab fa-java"></i> Java</span>
+        <span><i class="fas fa-globe"></i> Web Dev</span>
+        <span><i class="fas fa-database"></i> Systems</span>
+        <span><i class="fas fa-film"></i> Video Edit</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-briefcase"></i> View My Work</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Hire Me</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image">
+        <img src="profile.jpg" alt="Biruk Endegena" />
+      </div>
+      <div class="hero-card stat-card">
+        <i class="fas fa-code"></i>
+        <div>
+          <strong>5+</strong>
+          <span>Projects</span>
+        </div>
+      </div>
+      <div class="hero-card lang-card">
+        <i class="fas fa-laptop-code"></i>
+        <div>
+          <strong>Full-Stack</strong>
+          <span>Developer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-header">
+      <h2>Who I Am</h2>
+      <h3>About Me</h3>
+    </div>
+    <div class="about-container">
+      <div class="about-text">
+        <span class="about-badge"><i class="fas fa-graduation-cap"></i> BiT Student</span>
+        <h4>Computer Engineering Student & Software Developer</h4>
+        <p>
+          I'm Biruk Endegena, a Computer Engineering student at Bahir Dar Institute of Technology (BiT).
+          I build practical software solutions — from campus management systems to full-stack web apps —
+          combining strong engineering fundamentals with real-world project experience.
+        </p>
+        <p>
+          I enjoy turning complex problems into clean, elegant solutions, whether that's designing a
+          database schema, building a REST API, or crafting an engaging video story.
+        </p>
+        <ul class="about-info">
+          <li>
+            <strong>Degree</strong>
+            Computer Engineering
+          </li>
+          <li>
+            <strong>University</strong>
+            Bahir Dar Institute of Technology
+          </li>
+          <li>
+            <strong>Location</strong>
+            Bahir Dar, Ethiopia
+          </li>
+          <li>
+            <strong>Available For</strong>
+            Freelance & Internship
+          </li>
+        </ul>
+        <div class="skills">
+          <h5>Skills & Technologies</h5>
+          <div class="skill-tags">
+            <span>Java</span><span>Spring Boot</span><span>HTML5</span>
+            <span>CSS3</span><span>JavaScript</span><span>React</span>
+            <span>Python</span><span>MySQL</span><span>Git</span>
+            <span>REST APIs</span><span>Video Editing</span>
+          </div>
+        </div>
+        <a href="BIRUK_ENDEGENA_FlowCV_Resume_2026-12-09.pdf" download class="btn btn-primary"><i class="fas fa-download"></i> Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header">
+      <h2>My Work</h2>
+      <h3>Featured Projects</h3>
+    </div>
+    <div class="filter-btns">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="system">Systems</button>
+      <button class="filter-btn" data-filter="web">Web Dev</button>
+      <button class="filter-btn" data-filter="java">Java</button>
+      <button class="filter-btn" data-filter="video">Video</button>
+    </div>
+    <div class="projects-grid">
+
+      <!-- ICT Help Desk -->
+      <div class="project-card featured" data-category="system">
+        <div class="project-featured-badge"><i class="fas fa-star"></i> Featured</div>
+        <div class="project-icon-wrap system">
+          <i class="fas fa-headset"></i>
+        </div>
+        <div class="project-top system">Full-Stack Web System</div>
+        <h4>ICT Help Desk Management System</h4>
+        <p>
+          A full-featured IT support ticketing system built with PHP and MySQL, running on a local
+          XAMPP server. Streamlines the reporting, tracking, and resolution of ICT issues within
+          an organization — with role-based dashboards for staff, technicians, and admins, ticket
+          status updates, and issue history logging.
+        </p>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          <span>PHP</span><span>MySQL</span><span>XAMPP</span>
+        </div>
+      </div>
+
+      <!-- Dormitory Management -->
+      <div class="project-card featured" data-category="system">
+        <div class="project-featured-badge"><i class="fas fa-star"></i> Featured</div>
+        <div class="project-icon-wrap system">
+          <i class="fas fa-building"></i>
+        </div>
+        <div class="project-top system">Full-Stack Web System</div>
+        <h4>Dormitory Management System</h4>
+        <p>
+          A comprehensive campus dormitory management system built with PHP and MySQL, running on
+          a local XAMPP server. Handles student room allocation, check-in/check-out workflows,
+          maintenance request tracking, and fee management — with role-based access for students,
+          staff, and administrators.
+        </p>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          <span>PHP</span><span>MySQL</span><span>XAMPP</span>
+        </div>
+      </div>
+
+      <!-- CampusFind -->
+      <div class="project-card featured" data-category="web">
+        <div class="project-featured-badge"><i class="fas fa-star"></i> Featured</div>
+        <div class="project-icon-wrap web">
+          <i class="fas fa-map-marked-alt"></i>
+        </div>
+        <div class="project-top web">Full-Stack Web Application</div>
+        <h4>CampusFind</h4>
+        <p>
+          A full-stack campus navigation and resource discovery platform that helps students and
+          visitors locate buildings, facilities, departments, and campus services. Features an
+          interactive map, smart search, and a complete directory of campus resources — backed by
+          a secure REST API and a relational database.
+        </p>
+        <div class="project-tags">
+          <span>Vue 3</span><span>Java</span><span>Spring Boot</span>
+          <span>MySQL</span><span>REST API</span><span>Interactive Map</span>
+        </div>
+      </div>
+
+      <!-- E-Commerce -->
+      <div class="project-card" data-category="web">
+        <div class="project-icon-wrap web">
+          <i class="fas fa-shopping-cart"></i>
+        </div>
+        <div class="project-top web">Web Development</div>
+        <h4>E-Commerce Website</h4>
+        <p>
+          A fully responsive e-commerce platform with product listing, cart system, and
+          checkout flow built with HTML, CSS, and JavaScript.
+        </p>
+        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      </div>
+
+      <!-- REST API -->
+      <div class="project-card" data-category="java">
+        <div class="project-icon-wrap java">
+          <i class="fas fa-server"></i>
+        </div>
+        <div class="project-top java">Java / Spring Boot</div>
+        <h4>REST API Backend</h4>
+        <p>
+          A secure RESTful API with JWT authentication, role-based access control, and full
+          CRUD operations using Spring Boot.
+        </p>
+        <div class="project-tags"><span>Spring Boot</span><span>JWT</span><span>REST API</span></div>
+      </div>
+
+      <!-- Video -->
+      <div class="project-card" data-category="video">
+        <div class="project-icon-wrap video">
+          <i class="fas fa-video"></i>
+        </div>
+        <div class="project-top video">Video Editing</div>
+        <h4>Promotional Video</h4>
+        <p>
+          A professional promotional video with motion graphics, color grading, and sound design
+          for a local business brand.
+        </p>
+        <div class="project-tags">
+          <span>Premiere Pro</span><span>After Effects</span><span>Color Grading</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-header">
+      <h2>Get In Touch</h2>
+      <h3>Contact Me</h3>
+    </div>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h4>Let's Work Together</h4>
+        <p>
+          Have a project in mind, need a website, or want a system built? I'm open to freelance
+          work, collaborations, and internship opportunities. Let's connect!
+        </p>
+        <ul>
+          <li><i class="fas fa-envelope"></i> bura9380@gmail.com</li>
+          <li><i class="fas fa-phone"></i> +251 960 156 329</li>
+          <li>
+            <i class="fab fa-instagram"></i>
+            <a href="https://instagram.com/enoc_7th" target="_blank" style="color:inherit;">@enoc_7th</a>
+          </li>
+          <li>
+            <i class="fab fa-github"></i>
+            <a href="https://github.com/bura45262-dot" target="_blank" style="color:inherit;">bura45262-dot</a>
+          </li>
+          <li>
+            <i class="fab fa-telegram"></i>
+            <a href="https://t.me/aron5656" target="_blank" style="color:inherit;">@aron5656</a>
+          </li>
+          <li>
+            <i class="fab fa-linkedin"></i>
+            <a href="https://www.linkedin.com/in/biruk-endegena-b35655455/" target="_blank" style="color:inherit;">biruk-endegena</a>
+          </li>
+          <li><i class="fas fa-map-marker-alt"></i> Bahir Dar, Ethiopia</li>
+        </ul>
+        <div class="social-links">
+          <a href="https://instagram.com/enoc_7th" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="mailto:bura9380@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="https://github.com/bura45262-dot" target="_blank" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://t.me/aron5656" target="_blank" aria-label="Telegram">
+            <i class="fab fa-telegram"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/biruk-endegena-b35655455/" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" placeholder="Full Name" required />
+          <input type="email" placeholder="Email Address" required />
+        </div>
+        <input type="text" placeholder="Subject" required />
+        <textarea rows="5" placeholder="Your message..." required></textarea>
+        <button type="submit" class="btn btn-primary">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-logo">Biruk<span class="accent-dot">.</span></p>
+    <p>Designed & built by Biruk Endegena &copy; 2026</p>
+    <ul class="footer-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
